@@ -1,0 +1,22 @@
+{
+  "tasks": {
+    "t-demo-onboarding": {"title": "Onboarding-Mails für neuen Shop texten", "project": "Webshop", "status": "doing", "prio": "hoch", "due": "2026-12-15", "source": "Manuell", "sprint": "KW 50", "created": "2026-12-07T08:00:00Z", "by": "user"},
+    "t-mail-anna-preise": {"title": "Anna: Preisliste Q1 bestätigen", "project": "Einkauf", "status": "waiting", "prio": "mittel", "source": "Mail", "email": "anna@example.com", "contact": "Anna", "emailSubject": "Preisliste Q1", "waitingFor": "Anna", "waitingSince": "2026-12-03", "summary": "Du hast Anna am 3.12. die neue Preisliste geschickt und um Bestätigung bis Ende Woche gebeten. Noch keine Antwort.", "summaryAt": "2026-12-09", "created": "2026-12-03T10:00:00Z", "by": "claude"},
+    "t-jira-PROJ-42": {"title": "PROJ-42 Checkout-Button auf Mobile reparieren", "project": "Webshop", "status": "todo", "prio": "hoch", "source": "Jira", "jira": "PROJ-42", "due": "2026-12-11", "created": "2026-12-08T07:00:00Z", "by": "claude"},
+    "t-teams-ferien": {"title": "Ferien im HR-Tool eintragen", "project": "Allgemein", "status": "todo", "prio": "mittel", "source": "Teams", "due": "2026-12-12", "private": true, "created": "2026-12-09T07:00:00Z", "by": "claude"},
+    "t-cal-review": {"title": "Sprint-Review vorbereiten", "project": "Allgemein", "status": "backlog", "prio": "tief", "source": "Meeting", "created": "2026-12-09T07:00:00Z", "by": "claude"},
+    "t-demo-ga4": {"title": "Eigene IP in GA4 ausschliessen", "project": "Analytics", "status": "done", "prio": "mittel", "source": "Browser", "doneAt": "2026-12-08T14:20:00Z", "created": "2026-12-08T13:00:00Z", "by": "user"}
+  },
+  "log": {
+    "c-20261208-ga4": {"text": "Eigene IP in GA4 als internen Traffic ausgeschlossen", "project": "Analytics", "source": "Browser", "date": "2026-12-08", "time": "14:20", "by": "user"},
+    "c-20261209-anna": {"text": "Preisliste Q1 an Anna geschickt, Bestätigung angefragt", "project": "Einkauf", "source": "Mail", "date": "2026-12-03", "time": "10:05", "by": "claude"}
+  },
+  "meta": {
+    "settings": {"projects": ["Webshop", "Einkauf", "Analytics", "Allgemein"], "jiraBase": "https://example.atlassian.net", "mailWeb": "outlook", "followUpDays": 3},
+    "briefing": {"title": "Morgenübersicht", "date": "2026-12-10", "items": [
+      {"label": "Heute fällig", "text": "PROJ-42 Checkout-Button (seit gestern überfällig)", "taskIds": ["t-jira-PROJ-42"]},
+      {"label": "Nachfassen", "text": "Keine Antwort von Anna zur Preisliste seit 3.12.", "taskIds": ["t-mail-anna-preise"]},
+      {"label": "Termine", "text": "14:00 Sprint-Review"}
+    ]}
+  }
+}

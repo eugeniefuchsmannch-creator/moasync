@@ -1,0 +1,13 @@
+{
+  "name": "moasync",
+  "version": "1.0.0",
+  "description": "Personal Kanban work board that your AI agent keeps up to date from mail, calendar, chat and Jira.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "moasync": "server.js" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node -e \"const fs=require('fs');fs.mkdirSync('data',{recursive:true});if(fs.existsSync('data/board.json')){console.log('data/board.json existiert schon – nichts überschrieben.');process.exit(0)}fs.copyFileSync('examples/board.demo.json','data/board.json');console.log('Demo-Daten nach data/board.json kopiert.')\""
+  },
+  "engines": { "node": ">=18" }
+}

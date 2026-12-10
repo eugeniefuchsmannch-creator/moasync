@@ -1,0 +1,7 @@
+{
+  "name": "moasync",
+  "version": "1.0.0",
+  "description": "Personal Kanban work board (backlog, sprint, waiting, work log) that Claude keeps up to date from mail, calendar, Teams, Jira and chats.",
+  "license": "MIT",
+  "keywords": ["kanban", "productivity", "work-log", "outlook", "jira"]
+}

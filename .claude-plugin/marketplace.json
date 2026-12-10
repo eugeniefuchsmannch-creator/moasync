@@ -1,0 +1,11 @@
+{
+  "name": "moasync",
+  "owner": { "name": "MoaSync" },
+  "plugins": [
+    {
+      "name": "moasync",
+      "source": "./",
+      "description": "Personal Kanban work board that Claude keeps up to date from mail, calendar, chat and Jira."
+    }
+  ]
+}
