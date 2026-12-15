@@ -5,3 +5,6 @@ node_modules/
 
 # Persönliche Board-Daten nie committen
 data/board.json
+
+# Gepackter Skill liegt im GitHub-Release, nicht im Repo
+*.skill
