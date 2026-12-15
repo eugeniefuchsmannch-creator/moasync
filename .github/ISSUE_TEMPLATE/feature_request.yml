@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an idea or improvement
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: form
+    attributes:
+      label: Which form do you use?
+      options:
+        - Claude skill (claude.ai / Claude Desktop)
+        - Claude Code
+        - Codex / other agent
+        - Local board only (npm start)
+        - Doesn't matter
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+      description: Describe the situation in your daily work, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
